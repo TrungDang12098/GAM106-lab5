@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "GAM106_lab5.Controllers.APIGameController",
+    "Method": "GetAllResultByUser",
+    "RelativePath": "api/APIGame/GetAllResultByUser",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GAM106_lab5.Controllers.APIGameController",
+    "Method": "Login",
+    "RelativePath": "api/APIGame/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "GAM106_lab5.Controllers.LoginModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GAM106_lab5.Controllers.APIGameController",
+    "Method": "Register",
+    "RelativePath": "api/APIGame/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "GAM106_lab5.Controllers.LoginModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
